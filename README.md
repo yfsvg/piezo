@@ -1,0 +1,3 @@
+# Project goal:
+
+Mount a piezo contact microphone directly on a quadruped's (or any other legged robot’s) foot to pick up the vibration that travels through the ground at each footstrike, then fuse that signal with IMU and joint-encoder data to predict the terrain features and judge what the ground will actually do under the robot's weight. Silicone soles around each piezo disk to both protect feet and to reduce noise variation.
