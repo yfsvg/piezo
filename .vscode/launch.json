@@ -1,5 +1,6 @@
 {
     "configurations": [
+        
         {
             "name": "Flash Pico",
             "type": "debugpy",
@@ -14,6 +15,14 @@
             "type": "debugpy",
             "request": "launch",
             "program": "${workspaceFolder}/record.py",
+            "console": "integratedTerminal",
+            "subProcess": false
+        },
+        {
+            "name": "data sampler",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/dataSampler.py",
             "console": "integratedTerminal",
             "subProcess": false
         }
