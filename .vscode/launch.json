@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "name": "Flash Pico",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/flash.py",
+            "console": "integratedTerminal",
+            "subProcess": false,
+            "purpose": ["debug-in-terminal"]
+        },
+        {
+            "name": "record",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/record.py",
+            "console": "integratedTerminal",
+            "subProcess": false
+        }
+    ]
+}
